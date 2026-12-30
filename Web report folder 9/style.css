@@ -1,0 +1,56 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #183153, #00a6d6);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.clock-container {
+    background-color: white;
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+    color: #183153;
+    margin-bottom: 25px;
+}
+
+.clock {
+    font-size: 55px;
+    font-weight: bold;
+    color: #00a6d6;
+    margin-bottom: 20px;
+}
+
+#date {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.message {
+    color: #183153;
+    font-size: 16px;
+}
+
+@media (max-width: 480px) {
+    .clock-container {
+        padding: 25px;
+        width: 90%;
+    }
+
+    .clock {
+        font-size: 40px;
+    }
+}
